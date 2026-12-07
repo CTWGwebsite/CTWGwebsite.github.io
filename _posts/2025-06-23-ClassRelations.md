@@ -2,8 +2,8 @@
 layout: distill
 title: On the Sociology of Class Relations
 description: Essay by Max Horkheimer | Edited by James Crane
-tags: translation archive
-categories: Racketology
+tags: Translation Archive
+categories: Racketology James-Crane
 giscus_comments: true
 related_posts: true
 date: 2025-06-23

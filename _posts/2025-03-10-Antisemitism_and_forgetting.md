@@ -2,7 +2,8 @@
 layout: distill
 title: Suffering Reified. On Adorno’s Thoughts on Reification and Suffering
 description: Antisemitism and forgetting
-tags: report study write-up 
+tags: Report Study Write-up 
+categories: Esther-Balduz
 giscus_comments: true
 related_posts: true
 date: 2025-03-10

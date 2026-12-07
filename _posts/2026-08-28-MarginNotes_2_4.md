@@ -2,8 +2,8 @@
 layout: distill
 title: Fragments of a Dialectical Logic (1938-1949)
 description: Article from Margin Notes 2
-tags: journal write-up translation archive study
-categories: Margin-notes
+tags: Journal Write-up Translation Archive Study
+categories: Margin-notes James-Crane JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2026-08-28

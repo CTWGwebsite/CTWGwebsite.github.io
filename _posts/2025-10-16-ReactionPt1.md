@@ -2,8 +2,8 @@
 layout: distill
 title: Reflections on the Right and its Violence, Part I
 description: A Theoretical Investigation into Reactionary Violence
-tags: report write-up study
-categories:
+tags: Report Write-up Study
+categories: JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2025-10-16

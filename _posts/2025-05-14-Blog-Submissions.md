@@ -2,7 +2,8 @@
 layout: distill
 title: Blog Submission Guidelines
 description: Blog submissions are now open!
-tags: submissions
+tags: Submissions
+Categories: Submission
 giscus_comments: true
 related_posts: true
 date: 2025-05-18

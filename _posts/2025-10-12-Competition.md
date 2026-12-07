@@ -2,7 +2,7 @@
 layout: distill
 title: Racketology and the Development of Competition
 description: A Reply to Mac Parker
-tags: report write-up study
+tags: Report Write-up Study
 categories: Racketology Submission
 giscus_comments: true
 related_posts: true

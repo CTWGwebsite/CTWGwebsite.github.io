@@ -2,8 +2,8 @@
 layout: distill
 title: Essence in the Archaic. Notes Towards a Historical Materialist Account of the Concept of Essence
 description: Article from Margin Notes 1
-tags: journal write-up
-categories: Margin-notes
+tags: Journal Write-up
+categories: Margin-notes Mac-Parker
 giscus_comments: true
 related_posts: true
 date: 2025-03-22

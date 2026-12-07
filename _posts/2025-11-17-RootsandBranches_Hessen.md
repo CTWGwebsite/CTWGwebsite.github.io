@@ -2,8 +2,8 @@
 layout: distill
 title: Roots & Branches. Boris Hessen’s Marxist Science Historiography
 description: An Introduction to a Marxist Science Historiography
-tags: report write-up study
-categories: Nature Science
+tags: Report Write-up Study Nature Science
+categories: AnatarahB-Kaf
 giscus_comments: true
 related_posts: true
 date: 2025-11-17

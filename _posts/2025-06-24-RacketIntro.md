@@ -2,8 +2,8 @@
 layout: distill
 title: Introducing Racket Theory
 description: On the History and Themes of the Frankfurt School’s Racket Theory
-tags: archive study write-up
-categories: Racketology
+tags: Archive Study Write-up
+categories: Racketology James-Crane JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2025-06-24

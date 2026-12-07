@@ -2,7 +2,7 @@
 layout: distill
 title: Beneath Class and Consciousness
 description: A Critique of Phil A. Neel’s Theory of the Party
-tags: blog party critique
+tags: Blog Party Critique
 categories: Submission
 giscus_comments: true
 related_posts: true

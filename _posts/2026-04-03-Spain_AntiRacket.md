@@ -2,8 +2,8 @@
 layout: distill
 title: Horkheimer and Korsch. Collectivisation during the Spanish (Civil) War or The Spirit of the Anti-Racket
 description: On the Actuality of the "Anti-racket Forms"
-tags: report write-up study
-categories: History Racketology
+tags: Report Write-up Study History
+categories: Racketology Esther-Balduz
 giscus_comments: true
 related_posts: true
 date: 2026-04-03

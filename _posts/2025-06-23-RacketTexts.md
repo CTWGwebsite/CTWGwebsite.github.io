@@ -2,7 +2,7 @@
 layout: distill
 title: Fragments and Texts on Racket Theory
 description: Texts by Max Horkheimer | Translated and edited by James Crane
-tags: translation archive
+tags: Translation Archive
 categories: Racketology
 giscus_comments: true
 related_posts: true

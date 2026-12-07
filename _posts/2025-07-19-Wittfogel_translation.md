@@ -2,8 +2,8 @@
 layout: distill
 title: Natural Factors in Economic History by K. A. Wittfogel
 description: An excerpt translation of K. A. Wittfogel's 1932 text "Natural Factors in Economic History"
-tags: translation archive study
-categories: Nature
+tags: Translation Archive Study Nature
+categories: JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2025-07-19

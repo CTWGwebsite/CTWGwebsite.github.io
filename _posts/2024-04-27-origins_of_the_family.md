@@ -2,7 +2,8 @@
 layout: distill
 title: The Origins of Studien über Autorität und Familie
 description: A report on the early history of the Institute for Social Research's Studien über Autorität und Familie project
-tags: archive translation study report
+tags: Archive Translation Study Report
+categories: JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2024-04-27
