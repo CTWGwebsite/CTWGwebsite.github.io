@@ -27,7 +27,7 @@ Thank you all for your patience with this belated update. We've been up to a lot
 Session 1: Avicenna and the Aristotelian Left (12/20) with Anatarah Bin Kaf  
 Session 2: The Introduction to the Principle of Hope (01/03) with Anatarah Bin Kaf  
 Session 3: Bloch and the Student Movement (01/10) with Nora K.  
-Session 4: Dance and Hope (01/17) with Esther Planas Balduz  
+Session 4: Paradigmatic Labour in Dance, Theater, and Film (01/17) with Esther Planas Balduz  
 ---
 
 #### **Session 1: Avicenna and the Aristotelian Left (12/20) with Anatarah Bin Kaf**
@@ -87,7 +87,7 @@ Original translations of selected letters from: *“Lieber Genosse Bloch …”:
 
 ---
 
-#### **Session 4: Dance and Hope (01/17) with Esther Planas Balduz**:
+#### **Session 4: Paradigmatic Labour in Dance, Theater, and Film (01/17) with Esther Planas Balduz**:
 
 **Description:**   
 This session will examine various layers and implications of Bloch’s approach to gestures and movement, with comments on dance, theatre, film, folk, nationalism, and their relation to capitalism, fascism and communism. It is all about labour. A guiding model for post-Fordist subsumption, as many have already pointed out, concerns how the immaterial or self-managed, self-exploitative aspects of our reality today seem to find a prototype in how artists lived and worked. The crisis between different directions in possible ambiguous class socialisations; the notion of vocation thus confused virtue with religious mystical approaches to being an artist. Emotional labour: the artist loves his own sense of fate, of being called; thus, the dancer's pain and suffering are sublated into mysticism. Constant pain, body part deformations, skeletal problems for life to appear effortless, floating, energetic and full of life. With Bloch’s fragments on the issues of dance, expressionism, ritual dance, dervishes, blessed circles, theatre, dream factory rehearsal, sincere appearance, and theatre as a moral institution, we can think about matters relating to the cultural industry *qua* industry. Reading Bloch’s assessment at the time, about art in the context of rising fascism, art as subsumed by the bourgeois modalities of excellence and virtue or its dialectical other: liberation, naturalism, expression and exoticism. Conversely, we can see what Bloch makes of folk traditions, celebratory, collective situations and their forms of dance, non-exoticised Sufi dervishes, as forms practised outside transactive scenarios, where performance becomes mere mercenary, self-extractive praxis.  The critical approaches to the methods and techniques of new expressionist dance and silent film using mime or pantomime, and Bloch’s observation of self-exoticism, his view of various types of dancers, connect directly with issues of bondage, exploitation, transaction, meaning, functional purpose and the crisis it implies to work inside the capitalist context, which I have been asking and working with at various levels and moments in my career as an artist-performer.  
