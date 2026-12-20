@@ -2,8 +2,8 @@
 layout: distill
 title: The Economic Limits of Racketology
 description: Putting the Racket-concept to the Test
-tags: report write-up study
-categories: Racketology
+tags: Report Write-up Study
+categories: Racketology Mac-Parker
 giscus_comments: true
 related_posts: true
 date: 2025-07-08

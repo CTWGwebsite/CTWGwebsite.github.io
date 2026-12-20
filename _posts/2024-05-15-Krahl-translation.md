@@ -2,7 +2,8 @@
 layout: distill
 title: Hans-Jürgen Krahl's Authorities and Revolution
 description: A translation of Hans-Jürgen Krahl's 1968 text "Authorities and Revolution" | by J. E. Morain
-tags: translation 
+tags: Translation
+categories: JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2024-05-15

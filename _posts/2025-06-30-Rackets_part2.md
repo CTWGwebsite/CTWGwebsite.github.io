@@ -2,8 +2,8 @@
 layout: distill
 title: Class and Rackets, Part II - Domination
 description: Part 2 on the Frankfurt School's racket concept
-tags: report write-up study
-categories: Racketology
+tags: Report Write-up Study
+categories: Racketology Re-Tejus
 giscus_comments: true
 related_posts: true
 date: 2025-06-30

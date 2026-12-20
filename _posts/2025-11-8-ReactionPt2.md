@@ -2,8 +2,8 @@
 layout: distill
 title: Reflections on the Right and its Violence, Part II
 description: A Theoretical Investigation into Reactionary Violence
-tags: report write-up study
-categories:
+tags: Report Write-up Study
+categories: JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2025-11-8
@@ -28,7 +28,7 @@ toc:
     </div>
 </div>
 
-[Read Part I](https://ctwgwebsite.github.io/blog/2025/ReactionPt1/)
+[Read Part I](https://ctwg.net/blog/2025/ReactionPt1/)
 
 ## V \- Translatio Imperii
 

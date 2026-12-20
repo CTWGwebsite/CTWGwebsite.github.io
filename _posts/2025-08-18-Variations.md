@@ -2,7 +2,7 @@
 layout: distill
 title: Variations
 description: Fragmentary Theoretical Assays
-tags: report write-up study
+tags: Report Write-up Study
 categories: Racketology
 giscus_comments: true
 related_posts: true

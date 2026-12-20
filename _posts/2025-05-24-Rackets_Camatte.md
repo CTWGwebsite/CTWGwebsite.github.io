@@ -2,8 +2,8 @@
 layout: distill
 title: From Racket Theory to Real Domination
 description: A Comparison of the Frankfurt School and Jacques Camatte
-tags: report write-up study
-categories: Racketology
+tags: Report Write-up Study
+categories: Racketology JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2025-05-24

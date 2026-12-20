@@ -2,7 +2,7 @@
 layout: distill
 title: Shards of Spirit
 description: Article from Margin Notes 2
-tags: journal write-up
+tags: Journal Write-up
 categories: Margin-notes
 giscus_comments: true
 related_posts: true

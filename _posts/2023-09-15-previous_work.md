@@ -3,7 +3,7 @@ layout: post
 title: Previous Sessions and Work
 date: 2023-09-15 16:40:16
 description: Write-up of past reading group sessions
-tags: report session write-up
+tags: Report Session Write-up
 categories: first-post
 thumbnail: /assets/img/post1.jpg
 related_posts: true

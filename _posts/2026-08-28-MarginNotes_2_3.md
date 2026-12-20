@@ -2,8 +2,8 @@
 layout: distill
 title: The Biological Individual 
 description: Article from Margin Notes 2
-tags: journal write-up translation archive
-categories: Margin-notes
+tags: Journal Write-up Translation Archive Nature Science
+categories: Margin-notes AnatarahB-Kaf James-Crane
 giscus_comments: true
 related_posts: true
 date: 2026-08-28

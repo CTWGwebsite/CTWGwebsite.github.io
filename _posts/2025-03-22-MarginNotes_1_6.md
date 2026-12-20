@@ -2,8 +2,8 @@
 layout: distill
 title: On the Social Situation of Adorno’s Critical Music Theory
 description: Article from Margin Notes 1
-tags: journal write-up
-categories: Margin-notes
+tags: Journal Write-up
+categories: Margin-notes Zachary-Loeffler
 giscus_comments: true
 related_posts: true
 date: 2025-03-22

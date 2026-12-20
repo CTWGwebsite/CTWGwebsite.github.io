@@ -2,7 +2,8 @@
 layout: distill
 title: Help for the Helpless Teddie’s Music Theory of Communism, A Prelude
 description: A brief introduction to the music theory of communism
-tags: write-up
+tags: Write-up
+categories: Zachary-Loeffler
 giscus_comments: true
 related_posts: true
 date: 2024-04-21

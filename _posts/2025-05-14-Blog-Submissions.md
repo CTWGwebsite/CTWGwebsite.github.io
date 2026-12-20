@@ -2,7 +2,8 @@
 layout: distill
 title: Blog Submission Guidelines
 description: Blog submissions are now open!
-tags: submissions
+tags: Submissions
+Categories: Submission
 giscus_comments: true
 related_posts: true
 date: 2025-05-18
@@ -19,7 +20,7 @@ The Critical Theory Working Group is proud to welcome unsolicited submissions fo
 
 *Formal requirements* :
 
-* Original submissions should be a single finished text (not a pitch) with a maximum length of around 3000 words (not counting bibliography).
+* Original submissions should be a single finished text (not a pitch) with a maximum length of around 9000 words (not counting bibliography).
 * Submissions need not be traditional essays; we accept aphorisms, ‘theses,’ dialogues, and similar non-traditional genres of theoretical writing.
 * Submissions should be accompanied by a short summary or abstract of a few sentences (ca. 200 words).
 * US-American spelling and grammar is preferred, but not required.

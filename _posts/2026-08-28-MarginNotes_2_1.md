@@ -2,8 +2,8 @@
 layout: distill
 title: Lukács in Context. Organization, Revolution, Self-Criticism 
 description: Article from Margin Notes 2
-tags: journal write-up study
-categories: Margin-notes
+tags: Journal Write-up Study
+categories: Margin-notes JE-Morain
 giscus_comments: true
 related_posts: true
 date: 2026-08-28
