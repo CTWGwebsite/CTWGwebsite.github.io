@@ -51,7 +51,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/index.html";
           },
-        },{id: "post-beneath-class-and-consciousness",
+        },{id: "post-mutiny-and-counter-revolution",
+        
+          title: "Mutiny and Counter-Revolution",
+        
+        description: "On Noam Scheiber’s Mutiny and the antagonism between the Professional-Managerial Class and Working Class",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/Mutiny/";
+          
+        },
+      },{id: "post-beneath-class-and-consciousness",
         
           title: "Beneath Class and Consciousness",
         
