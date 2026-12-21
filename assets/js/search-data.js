@@ -457,6 +457,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
+            },},{id: "news-sign-up-sheet-for-ctwg-late-fall-early-winter-2023-the-zeitschrift-für-sozialforschung-organon-of-early-critical-theory",
+          title: 'Sign-up Sheet for CTWG Late Fall / Early Winter 2023 – The Zeitschrift...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2/";
             },},{id: "news-summer-2024-reading-group-the-fight-for-the-dialectic-of-enlightenment",
           title: 'Summer 2024 Reading Group: The Fight for the Dialectic of Enlightenment',
           description: "",
@@ -508,16 +513,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_13/";
-            },},{id: "news-",
-          title: '',
+            },},{id: "news-call-for-papers-mini-symposium-on-new-horkheimer-adorno-translations",
+          title: 'Call for Papers! Mini-Symposium on New Horkheimer/Adorno Translations',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_14/";
-            },},{id: "news-sign-up-sheet-for-ctwg-late-fall-early-winter-2023-the-zeitschrift-für-sozialforschung-organon-of-early-critical-theory",
-          title: 'Sign-up Sheet for CTWG Late Fall / Early Winter 2023 – The Zeitschrift...',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
             },},{id: "projects-margin-notes-volume-1",
           title: 'Margin Notes Volume 1',
           description: "Volume 1 of Margin Notes. Kernels of early critical theory.",
