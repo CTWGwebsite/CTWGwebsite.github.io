@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Call for Papers: Mini-Symposium on New Horkheimer/Adorno Translations
+title: Call for Papers! Mini-Symposium on New Horkheimer/Adorno Translations
 date: 2026-12-20
 inline: false
 related_posts: false
